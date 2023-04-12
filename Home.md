@@ -14,7 +14,7 @@
 
 **Für den technischen und wissenschaftlichen Gebrauch**
 - Führen Sie symbolische und numerische Berechnungen durch, lösen Sie Gleichungen, differenzieren und integrieren Sie Funktionen und vieles mehr direkt in Ihrem Dokument mit dem vollständig integrierten Computeralgebrasystem [SageMath](https://www.sagemath.org/)
-- Zugriff auf populäre Pakete wie [NumPy](https://numpy.org/), [SciPy](https://scipy.org/), [matplotlib](https://matplotlib.org/), [Sympy](https://www.sympy.org/), [Maxima](http://maxima.sourceforge.net/), [GAP](https://www.gap-system.org/), [FLINT](http://www.flintlib.org/), [R](http://www.r-project.org/) und [viele weitere](https://doc.sagemath.org/html/en/reference/spkg/)
+- Greifen auf populäre Pakete wie [NumPy](https://numpy.org/), [SciPy](https://scipy.org/), [matplotlib](https://matplotlib.org/), [Sympy](https://www.sympy.org/), [Maxima](http://maxima.sourceforge.net/), [GAP](https://www.gap-system.org/), [FLINT](http://www.flintlib.org/), [R](http://www.r-project.org/) und [viele weitere](https://doc.sagemath.org/html/en/reference/spkg/) zu
 - Importieren Sie Simulationen aus LTSpice zur weiteren Analyse, Visualisierung oder Berechnung
 - Analysieren Sie Ihre Messdaten, indem Sie automatisch Tabellen daraus erstellen und diese Daten direkt visualisieren und/oder interpolieren
 - Analysieren Sie Übertragungsfunktionen und visualisieren Sie die Ergebnisse mit Bode-Diagrammen, Sprungantworten und Gruppenverzögerungen
