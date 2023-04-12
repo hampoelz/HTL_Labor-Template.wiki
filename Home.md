@@ -48,8 +48,6 @@
 
 # Beispiele
 
-* [HTL_Diplomarbeit_Lastenheft.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft/releases/download/build/HTL_Diplomarbeit_Lastenheft.pdf) bzw.  [hampoelz/HTL_Diplomarbeit_Lastenheft](https://github.com/hampoelz/HTL_Diplomarbeit_Lastenheft)
-
 _Weitere Beispiele sind bald verfügbar._
 
 ---
