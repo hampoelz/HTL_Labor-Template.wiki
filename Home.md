@@ -50,6 +50,8 @@
 
 # Beispiele
 
+* [HTL_Labor-Template.pdf](https://github.com/hampoelz/HTL_Labor-Template/releases/download/build/HTL_Labor-Template.pdf)
+
 _Weitere Beispiele sind bald verfügbar._
 
 ---
