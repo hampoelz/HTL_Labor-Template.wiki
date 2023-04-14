@@ -7,10 +7,11 @@
 # Besonderheiten
 
 **Einsteiger Freundlich**
-- Ein-Klick-Installation der kompletten LaTeX-Umgebung unter Windows
+- Ein-Klick-Installation der kompletten LaTeX- und SageMath-Umgebung unter Windows
 - Kompatibel mit Computern in der Schule
 - Übersichtliche und geläufige Projektstruktur wie in anderen Projekten
 - Vorkonfigurierte LaTeX-Befehle und -Umgebungen
+- Vorkonfigurierte SageMath funktionen
 
 **Für den technischen und wissenschaftlichen Gebrauch**
 - Führen Sie symbolische und numerische Berechnungen durch, lösen Sie Gleichungen, differenzieren und integrieren Sie Funktionen und vieles mehr direkt in Ihrem Dokument mit dem vollständig integrierten Computeralgebrasystem [SageMath](https://www.sagemath.org/)
