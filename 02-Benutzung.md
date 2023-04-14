@@ -3,6 +3,7 @@
 * [Grundlagen](#grundlagen)
 * [Projektordnerstruktur](#projektordnerstruktur)
 * [Vorkonfigurierte Befehle](#vorkonfigurierte-befehle)
+  * [Liste der verwendeten Komponenten](#liste-der-verwendeten-komponenten)
 
 # Grundlagen
 
@@ -24,4 +25,33 @@ LaTeX-Document/
 
 # Vorkonfigurierte Befehle
 
-> ⚠️ WIP - Work in progress
+## Liste der verwendeten Komponenten
+
+Um einen Überblick über die in einer elektrischen Schaltung verwendeten Komponenten zu geben, kann eine Liste der verwendeten Komponenten in das Dokument eingefügt werden. Diese Liste enthält Informationen zu jeder Komponente, wie z. B. ihre Kategorie, Inventar-Nummer und Bezeichnung. Auf diese Weise können andere Personen den Schaltkreisentwurf präzise nachbilden oder mögliche Probleme erkennen und Änderungen vornehmen.
+
+Zu diesem Zweck stellt die Vorlage die Umgebung `devicelist` und die beiden dort zu verwendenden Befehle `devicecat` und `device` zur Verfügung:
+
+- `devicelist`: Umgebung zur Erstellung von Tabellen der in dem Projekt verwendeten elektronischen Komponenten.
+- `\devicecat{<Geräteart>}{<Geräte Anzahl>}{<Geräte>}`: Erstellt eine Kategorie für Geräte. Dieser Befehl wird innerhalb der `devicelist` Umgebung verwendet. Der Gerätekategorie-Name wird mit dem Parameter `Geräteart` angegeben. Der Parameter `Geräte Anzahl` wird auf die Anzahl der Geräte, die Sie der Kategorie hinzufügen, gesetzt. Komponenten werden im Parameter `Geräte` mit dem Befehl `\device` hinzugefügt.
+- `\device{<Inventar-Nummer>}{<Bezeichnung>}`: Definiert eine einzelne Komponente. Dieser Befehl wird innerhalb des Befehls `\devicecat` verwendet. Komponenten-Details werden mit den beiden Parametern `Inventar-Kennung` und `Bezeichnung` angegeben.
+
+Um beispielsweise eine Geräteliste für Widerstands-Dekaden mit drei Einträgen und einer weiteren Gerätekategorie für Multimeter mit zwei Einträgen zu erstellen, können Sie den folgenden Code verwenden:
+
+```tex
+\begin{devicelist}
+    \devicecat{Widerstands-Dekade}{3}{
+        \device{ET-LAB-RD01}{R_{1}}
+        \device{ET-LAB-RD02}{R_{2}}
+        \device{ET-LAB-RD03}{R_{L}}
+    }
+    \devicecat{Multimeter}{2}{
+        \device{ET-LAB-DM01}{I_{out}}
+        \device{ET-LAB-DM02}{U_{out}}
+    }
+\end{devicelist}
+```
+
+Mit diesem Code ergibt sich folgende Tabelle:
+
+![image](https://user-images.githubusercontent.com/28979769/232116804-f1269e61-9ded-4435-ad22-e3e4060e4e17.png)
+
