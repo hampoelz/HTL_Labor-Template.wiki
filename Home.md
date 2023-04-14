@@ -50,7 +50,7 @@
 
 # Beispiele
 
-* [HTL_Labor-Template.pdf](https://github.com/hampoelz/HTL_Labor-Template/releases/download/build/HTL_Labor-Template.pdf)
+* [HTL_Labor-Template.pdf](https://github.com/hampoelz/HTL_Labor-Template/releases/download/build/HTL_Labor-Template.pdf) bzw. [`/tests/`](https://github.com/hampoelz/HTL_Labor-Template/tree/main/tests)
 
 _Weitere Beispiele sind bald verfügbar._
 
