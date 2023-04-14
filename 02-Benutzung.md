@@ -31,8 +31,10 @@ Um einen Überblick über die in einer elektrischen Schaltung verwendeten Kompon
 
 Zu diesem Zweck stellt die Vorlage die Umgebung `devicelist` und die beiden dort zu verwendenden Befehle `devicecat` und `device` zur Verfügung:
 
-- `devicelist`: Umgebung zur Erstellung von Tabellen der in dem Projekt verwendeten elektronischen Komponenten.
-- `\devicecat{<Geräteart>}{<Geräte Anzahl>}{<Geräte>}`: Erstellt eine Kategorie für Geräte. Dieser Befehl wird innerhalb der `devicelist` Umgebung verwendet. Der Gerätekategorie-Name wird mit dem Parameter `Geräteart` angegeben. Der Parameter `Geräte Anzahl` wird auf die Anzahl der Geräte, die Sie der Kategorie hinzufügen, gesetzt. Komponenten werden im Parameter `Geräte` mit dem Befehl `\device` hinzugefügt.
+- `devicelist`: Umgebung zur Erstellung von Tabellen, der in dem Projekt verwendeten elektronischen Komponenten.
+
+- `\devicecat{<Geräteart>}{<Geräte Anzahl>}{<Geräte>}`: Erstellt eine Kategorie für Geräte. Dieser Befehl wird innerhalb der `devicelist` Umgebung verwendet. Der Gerätekategorie-Name wird mit dem Parameter `Geräteart` angegeben. Der Parameter `Geräte Anzahl` wird auf die Anzahl der Geräte gesetzt, die Sie zur Kategorie hinzufügen. Die Komponenten werden schließlich im Parameter `Geräte` mit dem Befehl `\device` hinzugefügt.
+
 - `\device{<Inventar-Nummer>}{<Bezeichnung>}`: Definiert eine einzelne Komponente. Dieser Befehl wird innerhalb des Befehls `\devicecat` verwendet. Komponenten-Details werden mit den beiden Parametern `Inventar-Kennung` und `Bezeichnung` angegeben.
 
 Um beispielsweise eine Geräteliste für Widerstands-Dekaden mit drei Einträgen und einer weiteren Gerätekategorie für Multimeter mit zwei Einträgen zu erstellen, können Sie den folgenden Code verwenden:
