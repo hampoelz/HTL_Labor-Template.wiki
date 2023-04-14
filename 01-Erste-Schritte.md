@@ -58,6 +58,8 @@ Bei der manuellen Installation von SageMath gibt es einige wichtige Dinge zu bea
 
 Unabhängig von der gewählten Installationsmethode müssen Sie ein [wrapper script](https://github.com/hampoelz/LaTeX-Science-Template/blob/main/scripts/sage.bat) zu Ihrer PATH-Umgebungsvariablen hinzufügen, damit Ihr LaTeX-Dokument die SageMath-Installation erkennen kann. Das Skript muss unbedingt den Namen `sage.bat` tragen. Das Skript ist unter folgender Adresse zu finden: [hampoelz/LaTeX-Science-Template/blob/main/scripts/sage.bat](https://github.com/hampoelz/LaTeX-Science-Template/blob/main/scripts/sage.bat)
 
+Außerdem müssen Sie SageTeX auch in Ihrer TeX-Distribution einbinden. Lesen Sie dazu den Abschnitt "Make SageTeX known to TeX" im [SageTeX-Installationshandbuch](https://doc.sagemath.org/html/en/tutorial/sagetex.html#sec-sagetex-install).
+
 Nachdem alles installiert wurde, erstellen Sie Ihr Dokument mit dieser Vorlage:
 
 1. Als erstes müssen Sie einen neuen Ordner erstellen, in dem das Dokument gespeichert wird
