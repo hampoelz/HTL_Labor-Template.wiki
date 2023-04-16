@@ -25,6 +25,14 @@ LaTeX-Document/
 
 # Vorkonfigurierte Befehle
 
+## Laborübung-Titel mit HTL-Weiz Logo
+
+Fügen Sie den Laborübung-Titel mit dem HTL-Weiz Logo ein.
+
+- **Verwendung:** `\labtitle{<Titel>}`
+
+**Hinweis:** Wenn Sie einen Titel ohne dem Zusatz "Laborübung" benötigen, sollten Sie den Befehl `\htltitle` der HTL-Vorlage in Betracht ziehen.
+
 ## Liste der verwendeten Komponenten
 
 Um einen Überblick über die in einer elektrischen Schaltung verwendeten Komponenten zu geben, kann eine Liste der verwendeten Komponenten in das Dokument eingefügt werden. Diese Liste enthält Informationen zu jeder Komponente, wie z. B. ihre Kategorie, Inventar-Nummer und Bezeichnung. Auf diese Weise können andere Personen den Schaltkreisentwurf präzise nachbilden oder mögliche Probleme erkennen und Änderungen vornehmen.
