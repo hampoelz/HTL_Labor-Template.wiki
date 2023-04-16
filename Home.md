@@ -54,7 +54,7 @@
 * [HTL_Labor_AktiveFilter.pdf](https://github.com/hampoelz/HTL_Labor_AktiveFilter/releases/download/build/HTL_Labor_AktiveFilter.pdf)_, source code: [hampoelz/HTL_Labor_AktiveFilter](https://github.com/hampoelz/HTL_Labor_AktiveFilter)_
 * [HTL_Labor_StromquelleNIV](https://github.com/hampoelz/HTL_Labor_StromquelleNIV/releases/download/build/HTL_Labor_StromquelleNIV.pdf)_, source code: [hampoelz/HTL_Labor_StromquelleNIV](https://github.com/hampoelz/HTL_Labor_StromquelleNIV)_
 * [HTL_Labor_Spannungsstabilisierung](https://github.com/hampoelz/HTL_Labor_Spannungsstabilisierung/releases/download/build/HTL_Labor_Spannungsstabilisierung.pdf)_, source code: [hampoelz/HTL_Labor_Spannungsstabilisierung](https://github.com/hampoelz/HTL_Labor_Spannungsstabilisierung)_
-* HTL_FilterAnalyse
+* [HTL_FilterAnalyse](https://github.com/hampoelz/HTL_FilterAnalyse/releases/download/build/HTL_FilterAnalyse.pdf)_, source code: [hampoelz/HTL_FilterAnalyse](https://github.com/hampoelz/HTL_FilterAnalyse)_
 
 _Weitere Beispiele sind bald verfügbar._
 
