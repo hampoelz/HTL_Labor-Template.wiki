@@ -3,6 +3,7 @@
 * [Grundlagen](#grundlagen)
 * [Projektordnerstruktur](#projektordnerstruktur)
 * [Vorkonfigurierte Befehle](#vorkonfigurierte-befehle)
+  * [Laborübung-Titel mit HTL-Weiz Logo](#laborübung-titel-mit-htl-weiz-logo)
   * [Liste der verwendeten Komponenten](#liste-der-verwendeten-komponenten)
 
 # Grundlagen
