@@ -56,8 +56,6 @@
 * [HTL_Labor_Spannungsstabilisierung.pdf](https://github.com/hampoelz/HTL_Labor_Spannungsstabilisierung/releases/download/build/HTL_Labor_Spannungsstabilisierung.pdf)_, source code: [hampoelz/HTL_Labor_Spannungsstabilisierung](https://github.com/hampoelz/HTL_Labor_Spannungsstabilisierung)_
 * [HTL_FilterAnalyse.pdf](https://github.com/hampoelz/HTL_FilterAnalyse/releases/download/build/HTL_FilterAnalyse.pdf)_, source code: [hampoelz/HTL_FilterAnalyse](https://github.com/hampoelz/HTL_FilterAnalyse)_
 
-_Weitere Beispiele sind bald verfügbar._
-
 ---
 
 <p align="center">
